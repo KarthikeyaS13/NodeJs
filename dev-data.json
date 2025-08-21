@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "location": "Mumbai, India"
+  },
+  {
+    "id": 2,
+    "name": "Priya Singh",
+    "email": "priya.singh@example.com",
+    "location": "Delhi, India"
+  },
+  {
+    "id": 3,
+    "name": "Rahul Verma",
+    "email": "rahul.verma@example.com",
+    "location": "Bengaluru, India"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Iyer",
+    "email": "sneha.iyer@example.com",
+    "location": "Chennai, India"
+  },
+  {
+    "id": 5,
+    "name": "Karthik Reddy",
+    "email": "karthik.reddy@example.com",
+    "location": "Hyderabad, India"
+  },
+  {
+    "id": 6,
+    "name": "Ananya Mehta",
+    "email": "ananya.mehta@example.com",
+    "location": "Pune, India"
+  },
+  {
+    "id": 7,
+    "name": "Rohan Das",
+    "email": "rohan.das@example.com",
+    "location": "Kolkata, India"
+  },
+  {
+    "id": 8,
+    "name": "Neha Kapoor",
+    "email": "neha.kapoor@example.com",
+    "location": "Jaipur, India"
+  },
+  {
+    "id": 9,
+    "name": "Vikram Joshi",
+    "email": "vikram.joshi@example.com",
+    "location": "Ahmedabad, India"
+  },
+  {
+    "id": 10,
+    "name": "Meera Nair",
+    "email": "meera.nair@example.com",
+    "location": "Kochi, India"
+  }
+]
